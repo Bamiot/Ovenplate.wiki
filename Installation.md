@@ -1,5 +1,0 @@
-# Windows
-
-# Linux
-
-# OSX
