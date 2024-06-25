@@ -1,0 +1,5 @@
+- [Home](https://github.com/Bamiot/Ovenplate/wiki)
+  [Snippets](https://github.com/Bamiot/Ovenplate/wiki#vscode-snippets)
+- [Configuration](https://github.com/Bamiot/Ovenplate/wiki/Configuration)
+  - [Themes & Dark mode](https://github.com/Bamiot/Ovenplate/wiki/Configuration#themes--dark-mode)
+  - [Localization](https://github.com/Bamiot/Ovenplate/wiki/Configuration#localization)
